@@ -336,9 +336,7 @@ PRODUCT_PACKAGES += \
     libremosaic_daemon \
     consumerir.msm8953 \
     fingerprint.fpc.default \
-    gatekeeper.msm8953 \
     gf_fingerprint.goodix.default \
-    keystore.msm8953 \
     libgf_algo \
     libgf_ca \
     libgf_hal \
